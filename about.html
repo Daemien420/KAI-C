@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | KAI COSTRUZIONI | Engineering & Strategic Consulting</title>
+    
+    <link rel="icon" type="image/png" href="IMG/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="IMG/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="IMG/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="IMG/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="KAI.C" />
+    <link rel="manifest" href="IMG/favicon/site.webmanifest" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Forces scrollbar to stay visible so the page doesn't "jump" when switching files */
+        html { scroll-behavior: smooth; overflow-y: scroll; }
+        .bg-construction { background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&q=80&w=2000'); background-size: cover; background-position: center; }
+        
+        /* MEGA MENU ANIMATION */
+        .mega-menu { transition: all 0.3s ease; visibility: hidden; opacity: 0; transform: translateY(8px); }
+        .group:hover .mega-menu { visibility: visible; opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-white font-sans text-slate-900 relative">
+
+    <nav class="p-5 flex justify-between items-center bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        
+        <a href="index.html" class="flex items-center space-x-2 group cursor-pointer">
+            <img src="IMG/logo kai TRANSPARENT.png" alt="KAI Costruzioni Logo" class="h-16 w-auto -my-4 translate-y-1 group-hover:opacity-80 transition-opacity duration-300">
+            <h1 class="text-xl font-black text-blue-950 uppercase tracking-tighter italic group-hover:text-blue-700 transition-colors duration-300">KAI COSTRUZIONI</h1>
+        </a>
+
+        <div class="hidden md:flex items-center space-x-10 font-bold uppercase tracking-[0.2em] text-xs text-slate-500">
+            <a href="index.html" class="hover:text-blue-600 transition">Home</a>
+
+            <div class="group static">
+                <button class="flex items-center hover:text-blue-600 transition uppercase tracking-[0.2em]">
+                    Sectors
+                    <svg class="w-2.5 h-2.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                
+                <div class="mega-menu absolute left-0 top-full w-full bg-white border-b border-slate-100 shadow-2xl z-50 py-12 px-6">
+                    <div class="max-w-6xl mx-auto grid grid-cols-12 gap-8 text-left">
+                        <div class="col-span-4 border-r border-slate-100 pr-8">
+                            <h3 class="text-2xl font-black text-blue-950 mb-4 normal-case tracking-tight">Sectors</h3>
+                            <p class="text-slate-500 normal-case tracking-normal text-sm leading-relaxed">
+                                We drive transparency, predictability and performance on complex projects and programmes, achieving successful outcomes and return on investment.
+                            </p>
+                        </div>
+                        
+                        <div class="col-span-4 flex flex-col space-y-4 pl-8">
+                            <a href="./sectors/clean-energy.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Clean energy</a>
+                            <a href="./sectors/conventional-energy.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Conventional and low carbon energy</a>
+                            <a href="./sectors/data-centers.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Data centres</a>
+                            <a href="./sectors/education.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Education</a>
+                            <a href="./sectors/industrials.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Industrials</a>
+                            <a href="./sectors/mining.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Mining</a>
+                            <a href="./sectors/sports-hospitality.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Sports, leisure and hospitality</a>
+                            <a href="./sectors/transport.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Transport</a>
+                        </div>
+
+                        <div class="col-span-4 flex flex-col space-y-4">
+                            <a href="./sectors/commercial.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Commercial development</a>
+                            <a href="./sectors/corporate-occupier.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Corporate occupier</a>
+                            <a href="./sectors/defence-security.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Defence and security</a>
+                            <a href="./sectors/healthcare.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Healthcare</a>
+                            <a href="./sectors/life-sciences.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Life sciences</a>
+                            <a href="./sectors/retail.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Retail</a>
+                            <a href="./sectors/transmission.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Transmission and distribution</a>
+                            <a href="./sectors/utilities.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Utilities</a>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            
+            <a href="projects.html" class="hover:text-blue-600 transition">Projects</a>
+            <a href="insights.html" class="hover:text-blue-600 transition">Insights</a>
+            <a href="services.html" class="hover:text-blue-600 transition">Services</a>
+            <a href="about.html" class="text-blue-600 border-b-2 border-blue-600">About</a>
+            <a href="locations.html" class="hover:text-blue-600 transition">Locations</a>
+
+            <div class="relative group cursor-pointer">
+                <div class="flex items-center hover:text-blue-600 transition uppercase">
+                    EN
+                    <svg class="w-2.5 h-2.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="absolute right-0 mt-0 w-28 bg-white border border-slate-100 shadow-xl opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none group-hover:pointer-events-auto z-50">
+                    <a href="it/index.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-xs">ITALIANO</a>
+                    <a href="es/index.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-xs">ESPAÑOL</a>
+                    <a href="ro/index.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 text-xs">ROMÂNĂ</a>
+                </div>
+            </div>
+
+            <a href="index.html#contact" class="bg-blue-900 text-white px-6 py-2.5 rounded-sm hover:bg-blue-800 transition tracking-widest ml-4">Inquire</a>
+        </div>
+    </nav>
+
+    <header class="relative z-40 h-[85vh] flex items-center text-white px-6 overflow-hidden bg-construction">
+        <div class="absolute top-0 left-0 w-full h-full bg-slate-900/80 z-10"></div>
+        <div class="max-w-6xl mx-auto w-full relative z-20">
+            <div class="max-w-3xl">
+                <span class="text-blue-400 font-bold tracking-[0.3em] uppercase text-xs mb-4 block">Our Story & Purpose</span>
+                <h2 class="text-6xl md:text-8xl font-black mb-8 leading-[0.9] uppercase tracking-tighter">Realizing <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-slate-100">Better Outcomes.</span></h2>
+                <p class="text-xl text-slate-300 mb-10 leading-relaxed font-light">From our roots in Puglia to a global consultancy, we navigate complexity to deliver a greener, more inclusive and productive world.</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 relative bg-white">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 relative z-20">
+            <div>
+                <h3 class="text-slate-400 font-bold uppercase tracking-widest text-xs mb-2">The Evolution</h3>
+                <h2 class="text-4xl font-black text-blue-950 uppercase italic mb-6">Our Journey</h2>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    Every great project begins with a bold idea. At KAI COSTRUZIONI, our story is one of transformation. We started with a vision to bring unparalleled technical rigor to the construction landscape of Puglia, and today, that vision has expanded into a multi-national strategic consultancy.
+                </p>
+                <p class="text-slate-600 leading-relaxed">
+                    By making the complex simple, we help our clients to realize their goals and deliver high-performing assets that improve lives. Our independence allows us to provide unbiased oversight, ensuring that every architectural venture is built on a foundation of transparency and predictability.
+                </p>
+            </div>
+            <div class="space-y-8">
+                <div class="border-l-4 border-blue-600 pl-6">
+                    <h4 class="text-xl font-bold text-blue-950 uppercase mb-2">Love a Challenge</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">We thrive on the most complex engineering hurdles, working tirelessly to see change through and raising standards every day.</p>
+                </div>
+                <div class="border-l-4 border-blue-600 pl-6">
+                    <h4 class="text-xl font-bold text-blue-950 uppercase mb-2">Stronger Together</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">We connect diverse teams of experts to collaborate. By focusing on what matters, we build a better world for everyone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-blue-950 py-24 px-6 text-white text-center relative z-40">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-black uppercase mb-6 leading-tight">Discuss your next development with <span class="text-blue-400">KAI COSTRUZIONI.</span></h2>
+            <p class="text-slate-400 mb-16 text-lg font-light italic">Headquartered in Puglia, serving clients globally.</p>
+            
+            <div class="bg-slate-900/50 p-8 md:p-12 border border-slate-800 rounded text-left">
+                
+                <div class="mb-10 text-center border-b border-slate-800 pb-10">
+                    <span class="block text-[10px] font-bold text-blue-400 uppercase tracking-widest mb-3">General Inquiries</span>
+                    <a href="mailto:kaicostruzioni@icloud.com" class="text-2xl md:text-4xl font-black text-white hover:text-blue-400 transition break-words">kaicostruzioni@icloud.com</a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-10 gap-x-8 text-center md:text-left">
+                    <div>
+                        <span class="block text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Italy</span>
+                        <a href="tel:+391234567890" class="text-lg font-medium text-slate-300 hover:text-white transition">+39 123 456 7890</a>
+                    </div>
+                    <div>
+                        <span class="block text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Spain</span>
+                        <a href="tel:+34123456789" class="text-lg font-medium text-slate-300 hover:text-white transition">+34 123 456 789</a>
+                    </div>
+                    <div>
+                        <span class="block text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Romania</span>
+                        <a href="tel:+40123456789" class="text-lg font-medium text-slate-300 hover:text-white transition">+40 123 456 789</a>
+                    </div>
+                    <div>
+                        <span class="block text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Estonia</span>
+                        <a href="tel:+3721234567" class="text-lg font-medium text-slate-300 hover:text-white transition">+372 123 4567</a>
+                    </div>
+                    <div>
+                        <span class="block text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Bulgaria</span>
+                        <a href="tel:+359123456789" class="text-lg font-medium text-slate-300 hover:text-white transition">+359 123 456 789</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="pt-20 pb-10 px-6 bg-white border-t border-slate-100 relative z-40">
+        <div class="max-w-6xl mx-auto flex flex-col space-y-12">
+            
+            <div class="flex flex-col-reverse md:flex-row justify-between items-center md:items-end w-full gap-8 md:gap-0 border-t border-slate-50 pt-8">
+                
+                <p class="text-slate-400 text-xs font-bold uppercase tracking-[0.3em]">&copy; 2026 KAI COSTRUZIONI</p>
+                
+                <div class="flex flex-wrap justify-center md:justify-end items-center gap-x-4 gap-y-3 text-slate-500 text-[10px] font-medium uppercase tracking-widest text-center md:text-right">
+                    <a href="NOTICES BTR/privacy-policy.html" class="hover:text-blue-900 transition">Privacy policy</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="NOTICES BTR/cookie-policy.html" class="hover:text-blue-900 transition">Cookie policy</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="NOTICES BTR/t-and-cs.html" class="hover:text-blue-900 transition">T&Cs</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="NOTICES BTR/modern-slavery-act.html" class="hover:text-blue-900 transition">Modern slavery act</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="NOTICES BTR/policies.html" class="hover:text-blue-900 transition">Policies</a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const svgNamespace = "http://www.w3.org/2000/svg";
+            const svg = document.createElementNS(svgNamespace, "svg");
+            // z-index 10 ensures it is perfectly layered between backgrounds and text
+            svg.setAttribute("style", "position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; overflow: visible;");
+            document.body.appendChild(svg);
+
+            let pathData = [];
+            let animationFrameId;
+
+            function getAbsTop(el) {
+                const rect = el.getBoundingClientRect();
+                return rect.top + window.scrollY;
+            }
+
+            function initLines() {
+                svg.innerHTML = '';
+                pathData = [];
+                if (animationFrameId) cancelAnimationFrame(animationFrameId);
+                
+                const header = document.querySelector('header');
+                const contact = document.getElementById('contact');
+                
+                if (!header || !contact) return;
+
+                const startY = getAbsTop(header) + header.offsetHeight;
+                const endY = getAbsTop(contact);
+                const height = endY - startY;
+                const width = document.body.clientWidth;
+
+                if (height <= 0) return;
+
+                // NEW Elegant Mathematical Routing: 
+                // Uses complex Bezier curves (C) and smooth continuations (S) to create architectural "S-bends".
+                // Bends sharply to the extreme 2% and 98% margins during the middle phase to dodge text blocks completely.
+                const curveConfigs = [
+                    // Left Line: Drops down, pushes out to 2% to dodge text, swoops inward to 15% at the bottom
+                    {
+                        d: (w, sy, h, ey) => `M ${w * 0.08} ${sy} C ${w * 0.08} ${sy + h * 0.25}, ${w * 0.02} ${sy + h * 0.35}, ${w * 0.02} ${sy + h * 0.6} S ${w * 0.15} ${sy + h * 0.85}, ${w * 0.15} ${ey}`,
+                        width: 1.5, op: 0.35
+                    },
+                    // Right Line: Mirrors the left, routing to the 98% extreme margin
+                    {
+                        d: (w, sy, h, ey) => `M ${w * 0.92} ${sy} C ${w * 0.92} ${sy + h * 0.25}, ${w * 0.98} ${sy + h * 0.35}, ${w * 0.98} ${sy + h * 0.6} S ${w * 0.85} ${sy + h * 0.85}, ${w * 0.85} ${ey}`,
+                        width: 1.5, op: 0.35
+                    },
+                    // Asymmetrical Accent Line: Fainter, adds layered depth on the right side behind the void spaces
+                    {
+                        d: (w, sy, h, ey) => `M ${w * 0.85} ${sy} C ${w * 0.85} ${sy + h * 0.2}, ${w * 0.78} ${sy + h * 0.4}, ${w * 0.88} ${ey}`,
+                        width: 1, op: 0.15
+                    }
+                ];
+
+                curveConfigs.forEach(config => {
+                    const path = document.createElementNS(svgNamespace, "path");
+                    const d = config.d(width, startY, height, endY);
+                    
+                    path.setAttribute("d", d);
+                    path.setAttribute("fill", "none");
+                    path.setAttribute("stroke", "#172554"); // Faint dark blue wire
+                    path.setAttribute("stroke-width", config.width);
+                    path.setAttribute("stroke-linecap", "round");
+                    path.setAttribute("opacity", config.op);
+                    
+                    svg.appendChild(path);
+
+                    const length = path.getTotalLength();
+                    let particles = [];
+
+                    for(let i = 0; i < 1; i++) {
+                        const dot = document.createElementNS(svgNamespace, "circle");
+                        dot.setAttribute("r", config.width * 2 + 1); 
+                        dot.setAttribute("fill", "#3B82F6"); // Bright, elegant Electric Blue
+                        dot.setAttribute("opacity", "0"); 
+                        svg.appendChild(dot);
+
+                        particles.push({
+                            element: dot,
+                            progress: -(Math.random() * 0.8), // Staggered start times
+                            speed: 0.0012 + (Math.random() * 0.0006) // Slower, calmer travel speed
+                        });
+                    }
+                    
+                    pathData.push({
+                        path: path,
+                        length: length,
+                        particles: particles
+                    });
+                });
+                
+                animate();
+            }
+
+            function animate() {
+                pathData.forEach(p => {
+                    p.particles.forEach(particle => {
+                        particle.progress += particle.speed;
+                        
+                        // When it hits the bottom, reset with a random pause for an elegant rhythm
+                        if (particle.progress >= 1) {
+                            particle.progress = -0.1 - (Math.random() * 0.4);
+                        }
+
+                        if (particle.progress >= 0 && particle.progress <= 1) {
+                            const point = p.path.getPointAtLength(p.length * particle.progress);
+                            particle.element.setAttribute("cx", point.x);
+                            particle.element.setAttribute("cy", point.y);
+                            
+                            // Smooth fade in at the top, fade out at the bottom
+                            let baseOpacity = 1;
+                            if (particle.progress < 0.1) baseOpacity = particle.progress / 0.1;
+                            if (particle.progress > 0.9) baseOpacity = (1 - particle.progress) / 0.1;
+                            
+                            // Subtle flicker effect
+                            const flicker = 0.8 + (Math.random() * 0.2); 
+                            
+                            particle.element.setAttribute("opacity", baseOpacity * flicker);
+                        } else {
+                            particle.element.setAttribute("opacity", "0");
+                        }
+                    });
+                });
+                
+                animationFrameId = requestAnimationFrame(animate);
+            }
+
+            window.addEventListener('resize', initLines);
+
+            // Brief timeout ensures font calculations finish before mathematical routing
+            setTimeout(initLines, 150);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JYP Entertainment HQ | KAI COSTRUZIONI</title>
+    
+    <!-- Standardized Favicon Block -->
+    <link rel="icon" type="image/png" href="../IMG/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="../IMG/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="../IMG/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../IMG/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="KAI.C" />
+    <link rel="manifest" href="../IMG/favicon/site.webmanifest" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; overflow-y: scroll; }
+        .mega-menu { transition: all 0.3s ease; visibility: hidden; opacity: 0; transform: translateY(8px); }
+        .group:hover .mega-menu { visibility: visible; opacity: 1; transform: translateY(0); }
+        .bg-project-hero {
+            background-image: linear-gradient(to top, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.4) 50%, transparent 100%), 
+            url('https://images.unsplash.com/photo-1541888086425-d81bb19240f5?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-white font-sans text-slate-900 flex flex-col min-h-screen relative">
+
+    <!-- EXACT COPY OF TOP NAVIGATION -->
+    <nav class="p-5 flex justify-between items-center bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        <a href="../index.html" class="flex items-center space-x-2 group cursor-pointer">
+            <img src="../IMG/logo kai TRANSPARENT.png" alt="KAI Costruzioni Logo" class="h-16 w-auto -my-4 translate-y-1 group-hover:opacity-80 transition-opacity duration-300">
+            <h1 class="text-xl font-black text-blue-950 uppercase tracking-tighter italic group-hover:text-blue-700 transition-colors duration-300">KAI COSTRUZIONI</h1>
+        </a>
+
+        <div class="hidden md:flex items-center space-x-10 font-bold uppercase tracking-[0.2em] text-xs text-slate-500">
+            <a href="../index.html" class="hover:text-blue-600 transition">Home</a>
+            <div class="group static">
+                <button class="flex items-center hover:text-blue-600 transition uppercase tracking-[0.2em]">
+                    Sectors
+                    <svg class="w-2.5 h-2.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="mega-menu absolute left-0 top-full w-full bg-white border-b border-slate-100 shadow-2xl z-50 py-12 px-6">
+                    <div class="max-w-6xl mx-auto grid grid-cols-12 gap-8 text-left">
+                        <div class="col-span-4 border-r border-slate-100 pr-8">
+                            <h3 class="text-2xl font-black text-blue-950 mb-4 normal-case tracking-tight">Sectors</h3>
+                            <p class="text-slate-500 normal-case tracking-normal text-sm leading-relaxed">We drive transparency, predictability and performance on complex projects and programmes, achieving successful outcomes and return on investment.</p>
+                        </div>
+                        <div class="col-span-4 flex flex-col space-y-4 pl-8">
+                            <a href="../sectors/clean-energy.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Clean energy</a>
+                            <a href="../sectors/conventional-energy.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Conventional and low carbon energy</a>
+                            <a href="../sectors/data-centres.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Data centres</a>
+                            <a href="../sectors/education.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Education</a>
+                            <a href="../sectors/industrials.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Industrials</a>
+                            <a href="../sectors/mining.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Mining</a>
+                            <a href="../sectors/sports-hospitality.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Sports, leisure and hospitality</a>
+                            <a href="../sectors/transport.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Transport</a>
+                        </div>
+                        <div class="col-span-4 flex flex-col space-y-4">
+                            <a href="../sectors/commercial.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Commercial development</a>
+                            <a href="../sectors/corporate-occupier.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Corporate occupier</a>
+                            <a href="../sectors/defence-security.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Defence and security</a>
+                            <a href="../sectors/healthcare.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Healthcare</a>
+                            <a href="../sectors/life-sciences.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Life sciences</a>
+                            <a href="../sectors/retail.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Retail</a>
+                            <a href="../sectors/transmission.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Transmission and distribution</a>
+                            <a href="../sectors/utilities.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Utilities</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="../projects.html" class="text-blue-600 border-b-2 border-blue-600 transition">Projects</a>
+            <a href="../insights.html" class="hover:text-blue-600 transition">Insights</a>
+            <a href="../services.html" class="hover:text-blue-600 transition">Services</a>
+            <a href="../about.html" class="hover:text-blue-900 transition">About</a>
+            <a href="../locations.html" class="hover:text-blue-600 transition">Locations</a>
+
+            <div class="relative group cursor-pointer">
+                <div class="flex items-center hover:text-blue-600 transition uppercase">
+                    EN
+                    <svg class="w-2.5 h-2.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="absolute right-0 mt-0 w-28 bg-white border border-slate-100 shadow-xl opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none group-hover:pointer-events-auto z-50">
+                    <a href="../it/PROJECTS/jyp-hq.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-xs">ITALIANO</a>
+                    <a href="../es/PROJECTS/jyp-hq.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-xs">ESPAÑOL</a>
+                    <a href="../ro/PROJECTS/jyp-hq.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 text-xs">ROMÂNĂ</a>
+                </div>
+            </div>
+            <a href="../index.html#contact" class="bg-blue-900 text-white px-6 py-2.5 rounded-sm hover:bg-blue-800 transition tracking-widest ml-4">Inquire</a>
+        </div>
+    </nav>
+
+    <!-- PROJECT HERO -->
+    <header class="relative h-[65vh] flex items-end pb-16 px-6 bg-project-hero">
+        <div class="max-w-6xl mx-auto w-full relative z-10 text-white">
+            <div class="mb-6 flex items-center space-x-2 text-[10px] font-bold uppercase tracking-[0.3em] text-blue-400">
+                <a href="../projects.html" class="hover:text-white transition">Projects</a>
+                <span class="text-slate-400">/</span>
+                <span class="text-white">Commercial Development</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-4 leading-tight">JYP Entertainment HQ</h1>
+            <p class="text-xl md:text-2xl text-slate-300 font-light max-w-2xl leading-relaxed border-l-4 border-blue-500 pl-6">
+                Delivering a state-of-the-art global headquarters for one of South Korea’s leading entertainment powerhouses.
+            </p>
+        </div>
+    </header>
+
+    <!-- PROJECT FAST FACTS -->
+    <section class="bg-white border-b border-slate-100 py-12 sticky top-[104px] z-40 bg-white/95 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="border-l border-slate-200 pl-6">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Client</span>
+                <span class="block text-lg font-black text-blue-950 uppercase tracking-tight">JYP Entertainment</span>
+            </div>
+            <div class="border-l border-slate-200 pl-6">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Location</span>
+                <span class="block text-lg font-black text-blue-950 uppercase tracking-tight">Seoul, South Korea</span>
+            </div>
+            <div class="border-l border-slate-200 pl-6">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Value</span>
+                <span class="block text-lg font-black text-blue-950 uppercase tracking-tight">Confidential</span>
+            </div>
+            <div class="border-l border-slate-200 pl-6">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Services</span>
+                <span class="block text-sm font-bold text-blue-600 uppercase tracking-tight">Project Management<br>Cost Control</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT CONTENT -->
+    <main class="py-20 px-6 flex-grow">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16">
+            
+            <div class="md:col-span-8 space-y-12">
+                <section>
+                    <h2 class="text-3xl font-black text-blue-950 uppercase tracking-tight mb-6">The Ambition</h2>
+                    <p class="text-slate-600 text-lg font-light leading-relaxed mb-4">
+                        JYP Entertainment, a cornerstone of the K-Pop industry, required a new global headquarters that reflected their creative energy while centralizing operations. The vision was to create a dynamic facility housing executive offices, artist training studios, state-of-the-art recording suites, and an organic cafeteria, all designed to foster creativity and talent development.
+                    </p>
+                    <p class="text-slate-600 text-lg font-light leading-relaxed">
+                        The challenge was delivering highly complex acoustic and structural requirements within a dense urban footprint in Seoul, while adhering to an aggressive timeline driven by the company's rapid global expansion.
+                    </p>
+                </section>
+
+                <div class="aspect-video w-full overflow-hidden bg-slate-100">
+                    <img src="https://images.unsplash.com/photo-1598006526135-29804e1837ff?auto=format&fit=crop&q=80&w=1200" alt="Studio Interior" class="w-full h-full object-cover">
+                </div>
+
+                <section>
+                    <h2 class="text-3xl font-black text-blue-950 uppercase tracking-tight mb-6">Our Approach</h2>
+                    <p class="text-slate-600 text-lg font-light leading-relaxed mb-4">
+                        KAI COSTRUZIONI was engaged as the lead Project and Cost Manager, orchestrating the integration of specialized acoustic engineers, international architects, and local contractors. We implemented a robust change-management process to accommodate evolving technical requirements for the recording studios without derailing the master schedule.
+                    </p>
+                    <ul class="list-disc pl-6 space-y-3 text-slate-600 font-light text-lg">
+                        <li>Managed the procurement of specialized, vibration-isolated structural materials.</li>
+                        <li>Delivered real-time cost reporting to ensure the bespoke interior fit-outs remained financially viable.</li>
+                        <li>Coordinated complex MEP (Mechanical, Electrical, and Plumbing) systems tailored to high-density occupancy and studio cooling.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-3xl font-black text-blue-950 uppercase tracking-tight mb-6">The Outcome</h2>
+                    <p class="text-slate-600 text-lg font-light leading-relaxed mb-4">
+                        The JYP Entertainment HQ was successfully handed over on time, providing an iconic, unified space that has dramatically enhanced operational efficiency. The facility sets a new benchmark in the entertainment industry for combining corporate functionality with world-class production capabilities, securing JYP's infrastructure for the next decade of growth.
+                    </p>
+                </section>
+            </div>
+
+            <!-- Right Column: Sidebar -->
+            <div class="md:col-span-4 space-y-12">
+                <div class="bg-slate-50 p-8 border border-slate-100">
+                    <h3 class="text-xs font-bold text-blue-400 uppercase tracking-widest mb-6">Project Lead</h3>
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-16 h-16 rounded-full bg-slate-300 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200" alt="Director" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-blue-950 uppercase tracking-tight">Elena Conti</h4>
+                            <p class="text-sm text-slate-500 font-light">Director, Asia-Pacific</p>
+                        </div>
+                    </div>
+                    <a href="mailto:expert@kaicostruzioni.com" class="block w-full text-center bg-blue-950 text-white px-6 py-3 text-[10px] font-black uppercase tracking-widest hover:bg-blue-800 transition">Contact Expert</a>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Related Sectors</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="../sectors/commercial.html" class="border border-slate-200 text-slate-600 px-4 py-2 text-xs font-bold uppercase tracking-widest hover:border-blue-600 hover:text-blue-600 transition">Commercial</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="bg-blue-950 py-20 px-6 text-center text-white mt-12">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl font-black uppercase tracking-tighter mb-8">Explore More of Our Work</h2>
+            <a href="../projects.html" class="inline-block border-2 border-white text-white px-10 py-4 font-black uppercase text-[10px] tracking-widest hover:bg-white hover:text-blue-900 transition">Back to All Projects</a>
+        </div>
+    </section>
+
+    <!-- EXACT COPY OF FOOTER -->
+    <footer class="pt-20 pb-10 px-6 bg-white border-t border-slate-100 relative z-40 mt-auto">
+        <div class="max-w-6xl mx-auto flex flex-col space-y-12">
+            <div class="flex flex-col-reverse md:flex-row justify-between items-center md:items-end w-full gap-8 md:gap-0 border-t border-slate-50 pt-8">
+                <p class="text-slate-400 text-xs font-bold uppercase tracking-[0.3em]">&copy; 2026 KAI COSTRUZIONI</p>
+                <div class="flex flex-wrap justify-center md:justify-end items-center gap-x-4 gap-y-3 text-slate-500 text-[10px] font-medium uppercase tracking-widest text-center md:text-right">
+                    <a href="../NOTICES BTR/privacy-policy.html" class="hover:text-blue-900 transition">Privacy policy</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/cookie-policy.html" class="hover:text-blue-900 transition">Cookie policy</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/t-and-cs.html" class="hover:text-blue-900 transition">T&Cs</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/modern-slavery-act.html" class="hover:text-blue-900 transition">Modern slavery act</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/policies.html" class="hover:text-blue-900 transition">Policies</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/sitemap.html" class="hover:text-blue-900 transition">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

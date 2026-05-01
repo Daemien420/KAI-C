@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utilities | KAI COSTRUZIONI</title>
+    
+    <!-- Standardized Favicon Block (with ../ for subfolder) -->
+    <link rel="icon" type="image/png" href="../IMG/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="../IMG/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="../IMG/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../IMG/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="KAI.C" />
+    <link rel="manifest" href="../IMG/favicon/site.webmanifest" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Forces scrollbar to stay visible so the page doesn't "jump" when switching files */
+        html { scroll-behavior: smooth; overflow-y: scroll; }
+        
+        /* MEGA MENU ANIMATION (Matched to Index) */
+        .mega-menu { transition: all 0.3s ease; visibility: hidden; opacity: 0; transform: translateY(8px); }
+        .group:hover .mega-menu { visibility: visible; opacity: 1; transform: translateY(0); }
+
+        /* INTERACTIVE ACCORDION GALLERY */
+        .accordion-container { 
+            display: flex; 
+            width: 100%; 
+            height: 600px; 
+            gap: 4px; 
+        }
+        .accordion-panel { 
+            flex: 1; 
+            position: relative; 
+            overflow: hidden; 
+            transition: flex 0.6s cubic-bezier(0.25, 1, 0.5, 1); 
+            cursor: pointer;
+            background-size: cover;
+            background-position: center;
+        }
+        .accordion-panel::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.6);
+            transition: background 0.6s ease;
+        }
+        .accordion-panel:hover { 
+            flex: 5; 
+        }
+        .accordion-panel:hover::before {
+            background: rgba(15, 23, 42, 0.2);
+        }
+        .accordion-content { 
+            position: absolute; 
+            bottom: 0; 
+            left: 0; 
+            width: 100%; 
+            padding: 3rem; 
+            background: linear-gradient(to top, rgba(15,23,42,0.95), rgba(15,23,42,0.4), transparent);
+            color: white; 
+            opacity: 0; 
+            transform: translateY(20px);
+            transition: all 0.5s ease;
+            transition-delay: 0.1s;
+        }
+        .accordion-panel:hover .accordion-content { 
+            opacity: 1; 
+            transform: translateY(0);
+        }
+        .accordion-title-vertical {
+            position: absolute; 
+            top: 2rem; 
+            left: 50%;
+            transform: translateX(-50%) rotate(180deg);
+            writing-mode: vertical-rl; 
+            color: white; 
+            font-weight: 900; 
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            transition: opacity 0.3s;
+            white-space: nowrap;
+        }
+        .accordion-panel:hover .accordion-title-vertical { 
+            opacity: 0; 
+        }
+
+        /* Mobile adjustments for accordion */
+        @media (max-width: 768px) {
+            .accordion-container { flex-direction: column; height: 800px; }
+            .accordion-title-vertical { 
+                writing-mode: horizontal-tb; 
+                transform: none; 
+                top: 50%; 
+                left: 2rem; 
+                transform: translateY(-50%);
+            }
+            .accordion-content { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-900 relative">
+
+    <!-- EXACT COPY OF TOP NAVIGATION (Adapted for subfolder) -->
+    <nav class="p-5 flex justify-between items-center bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        
+        <a href="../index.html" class="flex items-center space-x-2 group cursor-pointer">
+            <img src="../IMG/logo kai TRANSPARENT.png" alt="KAI Costruzioni Logo" class="h-16 w-auto -my-4 translate-y-1 group-hover:opacity-80 transition-opacity duration-300">
+            <h1 class="text-xl font-black text-blue-950 uppercase tracking-tighter italic group-hover:text-blue-700 transition-colors duration-300">KAI COSTRUZIONI</h1>
+        </a>
+        
+        <!-- Fixed Font Size (text-xs) and restored missing tabs -->
+        <div class="hidden md:flex items-center space-x-10 font-bold uppercase tracking-[0.2em] text-xs text-slate-500">
+            <a href="../index.html" class="hover:text-blue-600 transition">Home</a>
+
+            <div class="group static">
+                <button class="flex items-center text-blue-600 border-b-2 border-blue-600 transition uppercase tracking-[0.2em]">
+                    Sectors
+                    <svg class="w-2.5 h-2.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                
+                <div class="mega-menu absolute left-0 top-full w-full bg-white border-b border-slate-100 shadow-2xl z-50 py-12 px-6">
+                    <div class="max-w-6xl mx-auto grid grid-cols-12 gap-8 text-left">
+                        
+                        <div class="col-span-4 border-r border-slate-100 pr-8">
+                            <h3 class="text-2xl font-black text-blue-950 mb-4 normal-case tracking-tight">Sectors</h3>
+                            <p class="text-slate-500 normal-case tracking-normal text-sm leading-relaxed">
+                                We drive transparency, predictability and performance on complex projects and programmes, achieving successful outcomes and return on investment.
+                            </p>
+                        </div>
+                        
+                        <div class="col-span-4 flex flex-col space-y-4 pl-8">
+                            <a href="clean-energy.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Clean energy</a>
+                            <a href="conventional-energy.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Conventional and low carbon energy</a>
+                            <a href="data-centres.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Data centres</a>
+                            <a href="education.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Education</a>
+                            <a href="industrials.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Industrials</a>
+                            <a href="mining.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Mining</a>
+                            <a href="sports-hospitality.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Sports, leisure and hospitality</a>
+                            <a href="transport.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Transport</a>
+                        </div>
+
+                        <div class="col-span-4 flex flex-col space-y-4">
+                            <a href="commercial.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Commercial development</a>
+                            <a href="corporate-occupier.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Corporate occupier</a>
+                            <a href="defence-security.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Defence and security</a>
+                            <a href="healthcare.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Healthcare</a>
+                            <a href="life-sciences.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Life sciences</a>
+                            <a href="retail.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Retail</a>
+                            <a href="transmission.html" class="text-slate-600 hover:text-blue-600 transition normal-case tracking-normal text-sm font-medium">Transmission and distribution</a>
+                            <a href="utilities.html" class="text-blue-600 transition normal-case tracking-normal text-sm font-bold">Utilities</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+            <a href="../projects.html" class="hover:text-blue-600 transition">Projects</a>
+            <a href="../insights.html" class="hover:text-blue-600 transition">Insights</a>
+            <a href="../services.html" class="hover:text-blue-600 transition">Services</a>
+            <a href="../about.html" class="hover:text-blue-900 transition">About</a>
+            <a href="../locations.html" class="hover:text-blue-600 transition">Locations</a>
+
+            <div class="relative group cursor-pointer">
+                <div class="flex items-center hover:text-blue-600 transition uppercase">
+                    EN
+                    <svg class="w-2.5 h-2.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="absolute right-0 mt-0 w-28 bg-white border border-slate-100 shadow-xl opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none group-hover:pointer-events-auto z-50">
+                    <a href="../it/sectors/utilities.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-xs">ITALIANO</a>
+                    <a href="../es/sectors/utilities.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-xs">ESPAÑOL</a>
+                    <a href="../ro/sectors/utilities.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 text-xs">ROMÂNĂ</a>
+                </div>
+            </div>
+
+            <a href="../index.html#contact" class="bg-blue-900 text-white px-6 py-2.5 rounded-sm hover:bg-blue-800 transition tracking-widest ml-4">Inquire</a>
+        </div>
+    </nav>
+
+    <!-- UNIQUE SPLIT HERO DESIGN -->
+    <header class="flex flex-col md:flex-row h-auto md:h-[75vh] w-full">
+        <!-- Left Text Content -->
+        <div class="w-full md:w-1/2 bg-blue-950 text-white flex flex-col justify-center px-12 md:px-20 py-20 md:py-0">
+            <div class="mb-8 flex items-center space-x-2 text-[10px] font-bold uppercase tracking-[0.3em] text-blue-400">
+                <a href="../index.html" class="hover:text-white transition">Global Portfolio</a>
+                <span class="text-slate-600">/</span>
+                <span class="text-white">Utilities</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-8 leading-[0.9]">Securing The <br/><span class="text-blue-400">Lifeline</span> of <br/>Society.</h1>
+            <p class="text-lg md:text-xl text-slate-300 font-light leading-relaxed max-w-lg border-l-4 border-blue-600 pl-6">
+                Delivering resilient, sustainable, and high-performing water, gas, and telecommunications networks across the globe.
+            </p>
+        </div>
+        
+        <!-- Right Image Content -->
+        <div class="w-full md:w-1/2 h-[50vh] md:h-full bg-slate-200 relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000" alt="Utilities Infrastructure" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-blue-900/20 mix-blend-multiply"></div>
+        </div>
+    </header>
+
+    <!-- STATS BAND -->
+    <section class="bg-white border-b border-slate-100 py-12 relative z-20 shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="border-l border-slate-200 pl-6">
+                <span class="block text-4xl font-black text-blue-950 uppercase tracking-tighter">€20bn+</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Utility Assets Managed</span>
+            </div>
+            <div class="border-l border-slate-200 pl-6">
+                <span class="block text-4xl font-black text-blue-950 uppercase tracking-tighter">50M+</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">End Users Served</span>
+            </div>
+            <div class="border-l border-slate-200 pl-6">
+                <span class="block text-4xl font-black text-blue-950 uppercase tracking-tighter">AMP</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Regulatory Cycles Navigated</span>
+            </div>
+            <div class="border-l border-slate-200 pl-6">
+                <span class="block text-4xl font-black text-blue-950 uppercase tracking-tighter">Tier 1</span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Infrastructure Advisory</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE CHALLENGE -->
+    <section class="py-24 px-6 max-w-4xl mx-auto text-center">
+        <h3 class="text-blue-600 font-bold uppercase tracking-widest text-xs mb-4">The Challenge</h3>
+        <h2 class="text-4xl md:text-5xl font-black text-blue-950 uppercase mb-10 leading-tight italic">Modernizing Critical Infrastructure.</h2>
+        <p class="text-slate-600 text-xl font-light leading-relaxed mb-6">
+            Utility providers are facing a perfect storm: aging infrastructure, rapid population growth, extreme weather events driven by climate change, and increasingly stringent regulatory demands. To ensure continuity of supply, massive capital investment must be deployed efficiently and sustainably.
+        </p>
+        <p class="text-slate-600 text-lg font-light leading-relaxed">
+            At <strong>KAI COSTRUZIONI</strong>, we partner with water authorities, gas networks, and telecom operators to deliver programmatic certainty. We help clients navigate complex regulatory periods, optimize their capital expenditure (CAPEX) and operational expenditure (OPEX), and integrate digital technologies to build smart, resilient networks.
+        </p>
+    </section>
+
+    <!-- INTERACTIVE ACCORDION CAPABILITIES -->
+    <section class="py-12 px-6 max-w-7xl mx-auto mb-24">
+        <div class="mb-12">
+            <h2 class="text-3xl font-black text-blue-950 uppercase tracking-tighter italic">Our Core Markets</h2>
+            <p class="text-slate-500 font-light mt-2">Hover to explore our expertise across utility sub-sectors.</p>
+        </div>
+
+        <div class="accordion-container shadow-2xl rounded-sm overflow-hidden border border-slate-200 bg-slate-900">
+            
+            <!-- Panel 1: Water -->
+            <div class="accordion-panel" style="background-image: url('https://images.unsplash.com/photo-1541888086425-d81bb19240f5?auto=format&fit=crop&q=80&w=1200');">
+                <div class="accordion-title-vertical">Water & Wastewater</div>
+                <div class="accordion-content">
+                    <span class="text-blue-400 text-[10px] font-bold uppercase tracking-widest block mb-2">01. Sector Expertise</span>
+                    <h3 class="text-3xl font-black uppercase tracking-tight mb-4">Water & Wastewater</h3>
+                    <p class="text-slate-200 font-light text-sm max-w-md leading-relaxed mb-6">
+                        From advanced desalination plants and deep tunnel sewerage systems to smart metering and leak detection programs. We help water companies deliver regulatory commitments (AMP cycles), ensuring water security and environmental compliance.
+                    </p>
+                    <a href="#" class="inline-block border border-white px-6 py-2 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-blue-950 transition">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Panel 2: Gas -->
+            <div class="accordion-panel" style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=1200');">
+                <div class="accordion-title-vertical">Gas Networks</div>
+                <div class="accordion-content">
+                    <span class="text-blue-400 text-[10px] font-bold uppercase tracking-widest block mb-2">02. Sector Expertise</span>
+                    <h3 class="text-3xl font-black uppercase tracking-tight mb-4">Gas Distribution</h3>
+                    <p class="text-slate-200 font-light text-sm max-w-md leading-relaxed mb-6">
+                        Managing the complex replacement of legacy iron mains with future-proof polyethylene piping, while simultaneously preparing gas networks for the transition to hydrogen and biomethane blending.
+                    </p>
+                    <a href="#" class="inline-block border border-white px-6 py-2 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-blue-950 transition">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Panel 3: Telecoms -->
+            <div class="accordion-panel" style="background-image: url('https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=1200');">
+                <div class="accordion-title-vertical">Telecoms & Fiber</div>
+                <div class="accordion-content">
+                    <span class="text-blue-400 text-[10px] font-bold uppercase tracking-widest block mb-2">03. Sector Expertise</span>
+                    <h3 class="text-3xl font-black uppercase tracking-tight mb-4">Telecoms & Fiber</h3>
+                    <p class="text-slate-200 font-light text-sm max-w-md leading-relaxed mb-6">
+                        Accelerating the rollout of ultra-fast fiber-to-the-premises (FTTP) and 5G infrastructure. We provide the supply chain strategies and program controls required to connect rural and urban communities at scale.
+                    </p>
+                    <a href="#" class="inline-block border border-white px-6 py-2 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-blue-950 transition">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Panel 4: District Heating -->
+            <div class="accordion-panel" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1200');">
+                <div class="accordion-title-vertical">District Heating</div>
+                <div class="accordion-content">
+                    <span class="text-blue-400 text-[10px] font-bold uppercase tracking-widest block mb-2">04. Sector Expertise</span>
+                    <h3 class="text-3xl font-black uppercase tracking-tight mb-4">District Heating</h3>
+                    <p class="text-slate-200 font-light text-sm max-w-md leading-relaxed mb-6">
+                        Developing localized, low-carbon heating and cooling networks for municipalities and major developments, driving urban decarbonization and protecting communities from volatile energy markets.
+                    </p>
+                    <a href="#" class="inline-block border border-white px-6 py-2 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-blue-950 transition">Learn More</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CAPABILITIES GRID -->
+    <section class="bg-blue-950 py-24 px-6 text-white border-t-8 border-blue-600">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-xs font-black uppercase tracking-[0.4em] text-blue-400 mb-6">Service Delivery</h2>
+            <h3 class="text-4xl font-black uppercase mb-16 tracking-tighter">How We Drive Value</h3>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-blue-900/40 p-8 border border-blue-900 hover:border-blue-500 transition">
+                    <h4 class="text-xl font-bold uppercase mb-4 tracking-tight text-white">Regulatory Advisory</h4>
+                    <p class="text-slate-300 font-light text-sm leading-relaxed">Helping utilities prepare robust business plans for regulatory submissions, ensuring expenditure allowances are justified and optimized.</p>
+                </div>
+                <div class="bg-blue-900/40 p-8 border border-blue-900 hover:border-blue-500 transition">
+                    <h4 class="text-xl font-bold uppercase mb-4 tracking-tight text-white">Programme Controls</h4>
+                    <p class="text-slate-300 font-light text-sm leading-relaxed">Establishing PMO structures to govern vast, geographically dispersed portfolios, ensuring consistent reporting and performance tracking.</p>
+                </div>
+                <div class="bg-blue-900/40 p-8 border border-blue-900 hover:border-blue-500 transition">
+                    <h4 class="text-xl font-bold uppercase mb-4 tracking-tight text-white">Supply Chain Strategy</h4>
+                    <p class="text-slate-300 font-light text-sm leading-relaxed">Developing long-term alliance frameworks and incentivized contracts to secure contractor capacity in highly constrained labor markets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="bg-slate-100 py-24 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-black text-blue-950 uppercase mb-6 leading-tight">Future-proof your <br>utility networks.</h2>
+            <p class="text-slate-500 mb-12 text-lg font-light">Connect with our specialized utilities and infrastructure leads today.</p>
+            <div class="bg-white p-2 rounded shadow-md flex flex-col md:flex-row border border-slate-200">
+                <input type="email" placeholder="Enter your business email" class="flex-grow p-4 outline-none font-medium text-slate-900">
+                <button class="bg-blue-950 text-white px-10 py-4 font-bold uppercase tracking-widest text-xs hover:bg-blue-800 transition">Contact Our Experts</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXACT COPY OF FOOTER (Adapted for subfolder) -->
+    <footer class="pt-20 pb-10 px-6 bg-white border-t border-slate-100 relative z-40 mt-auto">
+        <div class="max-w-6xl mx-auto flex flex-col space-y-12">
+            
+            <div class="flex flex-col-reverse md:flex-row justify-between items-center md:items-end w-full gap-8 md:gap-0 border-t border-slate-50 pt-8">
+                
+                <p class="text-slate-400 text-xs font-bold uppercase tracking-[0.3em]">&copy; 2026 KAI COSTRUZIONI</p>
+                
+                <div class="flex flex-wrap justify-center md:justify-end items-center gap-x-4 gap-y-3 text-slate-500 text-[10px] font-medium uppercase tracking-widest text-center md:text-right">
+                    <a href="../NOTICES BTR/privacy-policy.html" class="hover:text-blue-900 transition">Privacy policy</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/cookie-policy.html" class="hover:text-blue-900 transition">Cookie policy</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/t-and-cs.html" class="hover:text-blue-900 transition">T&Cs</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/modern-slavery-act.html" class="hover:text-blue-900 transition">Modern slavery act</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/policies.html" class="hover:text-blue-900 transition">Policies</a>
+                    <span class="text-slate-300 hidden md:inline">&middot;</span>
+                    <a href="../NOTICES BTR/sitemap.html" class="hover:text-blue-900 transition">Sitemap</a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

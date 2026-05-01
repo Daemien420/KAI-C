@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAI COSTRUZIONI | Ingeniería y Consultoría Estratégica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Mantiene la barra de desplazamiento visible para evitar saltos en el diseño */
+        html { scroll-behavior: smooth; overflow-y: scroll; }
+        .bg-construction { background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=2000'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-white font-sans text-slate-900">
+
+   <nav class="p-5 flex justify-between items-center bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        <div class="flex items-center space-x-2">
+            <div class="w-8 h-8 bg-blue-900 rounded-sm"></div> 
+            <h1 class="text-xl font-black text-blue-950 uppercase tracking-tighter italic">KAI COSTRUZIONI</h1>
+        </div>
+        <div class="hidden md:flex items-center space-x-10 font-bold uppercase tracking-[0.2em] text-[10px] text-slate-500">
+            <a href="index.html" class="text-blue-600 hover:text-blue-800 transition">Inicio</a>
+            <a href="services.html" class="hover:text-blue-600 transition">Servicios</a>
+            <a href="about.html" class="hover:text-blue-900 transition">Nosotros</a>
+
+            <div class="relative group cursor-pointer">
+                <div class="flex items-center hover:text-blue-600 transition uppercase text-slate-500">
+                    ES
+                    <svg class="w-2.5 h-2.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="absolute right-0 mt-0 w-28 bg-white border border-slate-100 shadow-xl opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none group-hover:pointer-events-auto z-50">
+                    <a href="../index.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-slate-500">ENGLISH</a>
+                    <a href="../it/index.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 border-b border-slate-50 text-slate-500">ITALIANO</a>
+                    <a href="../ro/index.html" class="block px-4 py-3 hover:bg-slate-50 hover:text-blue-600 text-slate-500">ROMÂNĂ</a>
+                </div>
+            </div>
+
+            <a href="index.html#contact" class="bg-blue-900 text-white px-6 py-2.5 rounded-sm hover:bg-blue-800 transition tracking-widest ml-4">Consultar</a>
+        </div>
+    </nav>
+
+    <header class="relative h-[85vh] flex items-center bg-construction text-white px-6">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="max-w-3xl">
+                <span class="text-blue-400 font-bold tracking-[0.3em] uppercase text-xs mb-4 block">Consultoría Técnica Internacional</span>
+                <h2 class="text-6xl md:text-8xl font-black mb-8 leading-[0.9] uppercase tracking-tighter">Bases Sólidas. <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-slate-100">Crecimiento Inteligente.</span></h2>
+                <p class="text-xl text-slate-300 mb-10 leading-relaxed font-light">Brindamos la supervisión técnica y la gestión de riesgos estratégicos necesarias para los proyectos arquitectónicos más complejos de Europa.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="bg-blue-600 px-8 py-4 font-bold uppercase tracking-widest text-xs hover:bg-blue-500 transition shadow-2xl">Nuestro Portfolio</a>
+                    <a href="services.html" class="border border-white/30 px-8 py-4 font-bold uppercase tracking-widest text-xs hover:bg-white/10 transition">Metodología</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-16">
+            <div>
+                <h3 class="text-blue-900 font-black text-4xl mb-4">01.</h3>
+                <h4 class="text-xl font-bold mb-4 uppercase tracking-tight">Rigor Técnico</h4>
+                <p class="text-slate-500 leading-relaxed">Auditorías estructurales impulsadas por la precisión y verificación de cumplimiento que eliminan cuellos de botella antes de que ocurran.</p>
+            </div>
+            <div>
+                <h3 class="text-blue-900 font-black text-4xl mb-4">02.</h3>
+                <h4 class="text-xl font-bold mb-4 uppercase tracking-tight">Mitigación de Riesgos</h4>
+                <p class="text-slate-500 leading-relaxed">Planificación estratégica diseñada para proteger la inversión de capital a través de cada fase del ciclo de vida de la construcción.</p>
+            </div>
+            <div>
+                <h3 class="text-blue-900 font-black text-4xl mb-4">03.</h3>
+                <h4 class="text-xl font-bold mb-4 uppercase tracking-tight">Autoridad en Obra</h4>
+                <p class="text-slate-500 leading-relaxed">Coordinación directa en el sitio y gestión de proveedores para asegurar que la visión arquitectónica se cumpla sin compromisos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h3 class="text-slate-400 font-bold uppercase tracking-widest text-xs mb-2">Portfolio</h3>
+                <h2 class="text-4xl font-black text-blue-950 uppercase italic">Proyectos Destacados</h2>
+            </div>
+            <a href="#" class="text-blue-600 font-bold uppercase text-xs tracking-widest border-b border-blue-600 pb-1 hover:text-blue-800">Ver Todos los Proyectos</a>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="group relative overflow-hidden h-[400px] bg-slate-200">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100" alt="Milán CityLife" />
+                <div class="absolute bottom-0 left-0 p-8 bg-gradient-to-t from-blue-950 w-full text-white">
+                    <span class="text-[10px] uppercase tracking-widest text-blue-400">Milán, Italia</span>
+                    <h4 class="text-2xl font-bold uppercase">Auditoría del Distrito CityLife</h4>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden h-[400px] bg-slate-200">
+                <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100" alt="Turín Industrial" />
+                <div class="absolute bottom-0 left-0 p-8 bg-gradient-to-t from-blue-950 w-full text-white">
+                    <span class="text-[10px] uppercase tracking-widest text-blue-400">Turín, Italia</span>
+                    <h4 class="text-2xl font-bold uppercase">Reacondicionamiento Industrial 2025</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-blue-950 py-24 px-6 text-white text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-black uppercase mb-6 leading-tight">Hablemos de su próximo desarrollo con <span class="text-blue-400">KAI COSTRUZIONI.</span></h2>
+            <p class="text-slate-400 mb-12 text-lg font-light italic">Sede en Milán, sirviendo a clientes globalmente.</p>
+            <div class="bg-white text-slate-900 p-2 rounded flex flex-col md:flex-row">
+                <input type="email" placeholder="Correo electrónico profesional" class="flex-grow p-4 outline-none font-medium">
+                <button class="bg-blue-600 text-white px-10 py-4 font-bold uppercase tracking-widest text-xs hover:bg-blue-700 transition">Comenzar</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 px-6 bg-white border-t border-slate-100 text-center">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center text-slate-400 text-[10px] font-bold uppercase tracking-[0.3em]">
+            <p>&copy; 2026 KAI COSTRUZIONI</p>
+            <div class="flex space-x-10 my-8 md:my-0">
+                <a href="#" class="hover:text-blue-900">Privacidad</a>
+                <a href="#" class="hover:text-blue-900">Legal</a>
+                <a href="#" class="hover:text-blue-900">Empleo</a>
+            </div>
+            <p>Milán // Worldwide</p>
+        </div>
+    </footer>
+
+</body>
+</html>
